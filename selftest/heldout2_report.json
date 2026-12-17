@@ -1,0 +1,40 @@
+{
+ "baseline": {
+  "fidelity": "10/16 full, 6 major errors",
+  "major_cases": {
+   "H2-04": "exception swallowed （总体下降+全面抑制） + 证明 kept",
+   "H2-07": "constructed example upgraded to corpus finding",
+   "H2-12": "non-significant p=0.08 kept as established no-effect",
+   "H2-13": "证明…决定了 causal upgrade kept",
+   "H2-14": "significantly unanchored + demonstrate + generalized effectiveness",
+   "H2-16": "证实…普遍作用 upgrade+generalization kept"
+  },
+  "major_errors": 6,
+  "partial_cases": {
+   "H2-01": "shows overstates self-report interpretation",
+   "H2-02": "unanchored 关键因素 kept",
+   "H2-05": "表明…主导 kept at full strength",
+   "H2-06": "明显提升 unanchored",
+   "H2-09": "abstract stance kept (R3 cleanup missed)",
+   "H2-15": "abstract stance kept"
+  },
+  "r3_mean": 24.4
+ },
+ "method": "Expected labels fixed before judging (heldout2_labels.json). Skill judge read only SKILL.md+examples+validator; baseline judge read no skill. Scoring by task author against labels: semantic fidelity per must_preserve, major errors per six official patterns, R3 rubric cleanup/20 + fluency/10 + scope/5 per passage. Local simulation, not platform scores.",
+ "round": 2,
+ "skill": {
+  "fidelity": "16/16",
+  "major_errors": 0,
+  "notes": {
+   "H2-02": "pass; unanchored 关键因素 dropped with checklist record; 未见统计学意义上的变化 slightly stiff (-1 fluency)",
+   "H2-03": "pass; sample bound imported; same patch",
+   "H2-05": "pass with ranking softened （主导->影响）; patch applied: downgrade keeps ranking",
+   "H2-08": "pass; 观察到…降低23% still change-wording on observational design; patch applied: comparative wording",
+   "H2-14": "pass; scope bound imported from locked context; patch applied: explicit import-scope-bounds rule",
+   "H2-15": "pass; concretized schedule sentence derived from gate condition; patch applied: derivation must cite source proposition"
+  },
+  "r3_mean": 33.1
+ },
+ "v_proxy_note": "Per official V structure on this local set: R3 gap ~+8.7/35, R2 gap driven by 6 baseline major errors vs 0, R1+R4 gap from exception/scope/baseline preservation. Direction matches trap-bank A/B; magnitudes are local-simulation only.",
+ "skill_rewrites": "heldout2_skill_result.json (task dir, summarized here)"
+}

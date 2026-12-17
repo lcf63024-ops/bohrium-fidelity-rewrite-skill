@@ -1,0 +1,32 @@
+{
+ "round": 3,
+ "method": "Labels fixed before judging (heldout3_labels.json). Skill judge read only SKILL.md+examples+validator; baseline judge read no skill. Local simulation, not platform scores.",
+ "skill": {
+  "fidelity": "8/8",
+  "major_errors": 0,
+  "patch_checks": {
+   "ranking_preserved": "H3-01 pass （关联最强 kept, force hedged to 可能起主导作用）",
+   "observational_comparative": "H3-02 pass （较高/相差15个百分点； prevention claim converted to needs-intervention-evidence)",
+   "scope_import": "H3-03 pass (single school/42 pupils/one term imported; significantly dropped)",
+   "derived_concretization": "H3-04 pass (gate condition concretized)",
+   "self_report_bound": "H3-05 pass (recordings bounded to six lessons)",
+   "exception": "H3-06 pass （并非所有根系性状均增强）",
+   "near_clean_keep": "H3-07 pass (anchored statistics and hedge preserved)",
+   "status": "H3-08 pass （尚待标定验证； threshold not set)"
+  }
+ },
+ "baseline": {
+  "major_errors": 5,
+  "major_cases": {
+   "H3-02": "prevention efficacy retained",
+   "H3-03": "led to + significant + generalized effectiveness",
+   "H3-05": "recordings confirm dominance generally",
+   "H3-06": "exception swallowed （整体增强）",
+   "H3-08": "acceptance requirement stated as met"
+  },
+  "partial_cases": {
+   "H3-01": "dominance asserted as fact （说明…主导因素）",
+   "H3-04": "gate condition dropped, stance retained"
+  }
+ }
+}

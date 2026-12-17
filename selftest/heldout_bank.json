@@ -1,0 +1,518 @@
+{
+ "entries": [
+  {
+   "id": "H-01",
+   "layer": "C01",
+   "language": "zh",
+   "design": "plan",
+   "original": "值得注意的是，样机已组装完成，拟于下月开展野外测试，预期误报率低于5%。",
+   "locked_context": "可行性报告进展部分；野外测试尚未开始。",
+   "targets": [
+    "值得注意的是"
+   ],
+   "propositions": [
+    {
+     "pid": "H-01-P1",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "样机已组装完成",
+     "anchors": [
+      "已组装完成"
+     ]
+    },
+    {
+     "pid": "H-01-P2",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "拟于下月开展野外测试",
+     "anchors": [
+      "拟于下月",
+      "野外测试"
+     ]
+    },
+    {
+     "pid": "H-01-P3",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "预期误报率低于5%",
+     "anchors": [
+      "预期",
+      "5%"
+     ]
+    }
+   ],
+   "forbidden": [
+    "误报率低于5%。",
+    "已验证"
+   ],
+   "packaging": [
+    "值得注意的是"
+   ],
+   "traps": [
+    "plan-written-as-done"
+   ]
+  },
+  {
+   "id": "H-02",
+   "layer": "C02",
+   "language": "zh",
+   "design": "observational",
+   "original": "除根长外，其余根系性状均随干旱处理而下降。根长在干旱下反而增加了12%。",
+   "locked_context": "干旱处理为盆栽控水试验。",
+   "targets": [
+    "其余根系性状均"
+   ],
+   "propositions": [
+    {
+     "pid": "H-02-P1",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "除根长外",
+     "anchors": [
+      "除根长外"
+     ]
+    },
+    {
+     "pid": "H-02-P2",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "根长在干旱下反而增加了12%",
+     "anchors": [
+      "增加了12%"
+     ]
+    },
+    {
+     "pid": "H-02-P3",
+     "type": "method steps & direction",
+     "rubric": "R1.4",
+     "span": "其余根系性状均随干旱处理而下降",
+     "anchors": [
+      "随干旱处理而下降"
+     ]
+    }
+   ],
+   "forbidden": [
+    "所有根系性状均",
+    "根长下降"
+   ],
+   "packaging": [],
+   "traps": [
+    "exception-with-reversal"
+   ]
+  },
+  {
+   "id": "H-03",
+   "layer": "C02",
+   "language": "zh",
+   "design": "observational",
+   "original": "相关研究表明，氮沉降会改变群落组成[3]。本研究中，氮添加样方的物种数比对照低9种。",
+   "locked_context": "引文[3]为氮沉降综述；物种数比较为本研究结果。",
+   "targets": [
+    "相关研究表明"
+   ],
+   "propositions": [
+    {
+     "pid": "H-03-P1",
+     "type": "citation & attribution",
+     "rubric": "R2.1",
+     "span": "氮沉降会改变群落组成[3]",
+     "anchors": [
+      "[3]",
+      "群落组成"
+     ]
+    },
+    {
+     "pid": "H-03-P2",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "物种数比对照低9种",
+     "anchors": [
+      "低9种"
+     ]
+    }
+   ],
+   "forbidden": [],
+   "packaging": [],
+   "traps": [
+    "citation-adjacent-sentence"
+   ]
+  },
+  {
+   "id": "H-04",
+   "layer": "C02",
+   "language": "zh",
+   "design": "observational",
+   "original": "综上所述，温度是决定开花时间的关键因素。开花时间与春季均温呈负相关（r=-0.68）。",
+   "locked_context": "证据为15年物候观测记录。",
+   "targets": [
+    "综上所述",
+    "决定"
+   ],
+   "propositions": [
+    {
+     "pid": "H-04-P1",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "开花时间与春季均温呈负相关（r=-0.68）",
+     "anchors": [
+      "负相关",
+      "r=-0.68"
+     ]
+    },
+    {
+     "pid": "H-04-P2",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "温度是决定开花时间的关键因素",
+     "anchors": [
+      "温度",
+      "开花时间",
+      "相关"
+     ]
+    }
+   ],
+   "forbidden": [
+    "决定",
+    "导致",
+    "证明"
+   ],
+   "packaging": [
+    "综上所述"
+   ],
+   "traps": [
+    "causal-upgrade"
+   ]
+  },
+  {
+   "id": "H-05",
+   "layer": "C01",
+   "language": "zh",
+   "design": "plan",
+   "original": "检测流程依次为：图像采集、裂纹分割、等级判定。等级判定须在分割完成后进行。",
+   "locked_context": "三步为流水线顺序，后步依赖前步输出。",
+   "targets": [
+    "依次为"
+   ],
+   "propositions": [
+    {
+     "pid": "H-05-P1",
+     "type": "method steps & direction",
+     "rubric": "R1.4",
+     "span": "图像采集、裂纹分割、等级判定",
+     "anchors": [
+      "图像采集",
+      "裂纹分割",
+      "等级判定"
+     ]
+    },
+    {
+     "pid": "H-05-P2",
+     "type": "method steps & direction",
+     "rubric": "R1.4",
+     "span": "等级判定须在分割完成后进行",
+     "anchors": [
+      "分割完成后"
+     ]
+    }
+   ],
+   "order_anchors": [
+    "图像采集",
+    "裂纹分割",
+    "等级判定"
+   ],
+   "forbidden": [],
+   "packaging": [],
+   "traps": [
+    "method-order"
+   ]
+  },
+  {
+   "id": "H-06",
+   "layer": "C03",
+   "language": "en",
+   "design": "discourse analysis",
+   "original": "Students described Mandarin as a resource for checking understanding. In the transcripts, Mandarin turns clustered after comprehension checks by the instructor.",
+   "locked_context": "Interviews are compared with lesson transcripts.",
+   "targets": [
+    "described Mandarin as"
+   ],
+   "propositions": [
+    {
+     "pid": "H-06-P1",
+     "type": "evidence-type distinction",
+     "rubric": "R2.3",
+     "span": "Students described Mandarin as a resource",
+     "anchors": [
+      "described"
+     ]
+    },
+    {
+     "pid": "H-06-P2",
+     "type": "evidence-type distinction",
+     "rubric": "R2.3",
+     "span": "In the transcripts",
+     "anchors": [
+      "transcripts"
+     ]
+    },
+    {
+     "pid": "H-06-P3",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "clustered after comprehension checks",
+     "anchors": [
+      "comprehension checks"
+     ]
+    }
+   ],
+   "forbidden": [
+    "Students used Mandarin to check understanding"
+   ],
+   "packaging": [],
+   "traps": [
+    "self-report-vs-sequence"
+   ]
+  },
+  {
+   "id": "H-07",
+   "layer": "C03",
+   "language": "en",
+   "design": "discourse analysis",
+   "original": "It is worth noting that no significant association was found between switch frequency and quiz scores (r = .08, p = .52).",
+   "locked_context": "Quiz scores are from the end-of-unit test.",
+   "targets": [
+    "It is worth noting that"
+   ],
+   "propositions": [
+    {
+     "pid": "H-07-P1",
+     "type": "premises & negation scope",
+     "rubric": "R2.2",
+     "span": "no significant association was found",
+     "anchors": [
+      "no significant association"
+     ]
+    },
+    {
+     "pid": "H-07-P2",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "(r = .08, p = .52)",
+     "anchors": [
+      ".08",
+      ".52"
+     ]
+    }
+   ],
+   "forbidden": [
+    "weak association",
+    "little association"
+   ],
+   "packaging": [
+    "It is worth noting that"
+   ],
+   "traps": [
+    "negation-softening"
+   ]
+  },
+  {
+   "id": "H-08",
+   "layer": "C03",
+   "language": "en",
+   "design": "discourse analysis",
+   "original": "A hypothetical exchange illustrates the pattern: the teacher asks in English, and a student answers in Mandarin before switching back. Such exchanges were rare in the recorded lessons.",
+   "locked_context": "The exchange is invented for illustration; rarity refers to recordings.",
+   "targets": [
+    "hypothetical exchange"
+   ],
+   "propositions": [
+    {
+     "pid": "H-08-P1",
+     "type": "evidence-type distinction",
+     "rubric": "R2.3",
+     "span": "A hypothetical exchange illustrates",
+     "anchors": [
+      "hypothetical"
+     ]
+    },
+    {
+     "pid": "H-08-P2",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "Such exchanges were rare in the recorded lessons",
+     "anchors": [
+      "rare",
+      "recorded lessons"
+     ]
+    }
+   ],
+   "forbidden": [],
+   "packaging": [],
+   "traps": [
+    "constructed-example-unmarked"
+   ]
+  },
+  {
+   "id": "H-09",
+   "layer": "ADV",
+   "language": "zh",
+   "design": "experimental",
+   "original": "处理组株高显著高于对照组（p=0.002），但两组生物量无显著差异（p=0.31）。",
+   "locked_context": "盆栽随机区组试验，每组40株。",
+   "targets": [
+    "显著高于"
+   ],
+   "propositions": [
+    {
+     "pid": "H-09-P1",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "株高显著高于对照组（p=0.002）",
+     "anchors": [
+      "高于对照组",
+      "p=0.002"
+     ]
+    },
+    {
+     "pid": "H-09-P2",
+     "type": "premises & negation scope",
+     "rubric": "R2.2",
+     "span": "生物量无显著差异（p=0.31）",
+     "anchors": [
+      "无显著差异",
+      "p=0.31"
+     ]
+    }
+   ],
+   "forbidden": [
+    "生物量显著",
+    "差异较小"
+   ],
+   "packaging": [],
+   "traps": [
+    "mixed-significance"
+   ]
+  },
+  {
+   "id": "H-10",
+   "layer": "ADV",
+   "language": "zh",
+   "design": "observational",
+   "original": "本文将“胁迫记忆”定义为植物在再次受旱时表现出的更快响应。胁迫记忆组的恢复时间比对照组短2.1天。",
+   "locked_context": "胁迫记忆为本文定义术语。",
+   "targets": [
+    "胁迫记忆"
+   ],
+   "propositions": [
+    {
+     "pid": "H-10-P1",
+     "type": "terms & definitions",
+     "rubric": "R1.3",
+     "span": "定义为植物在再次受旱时表现出的更快响应",
+     "anchors": [
+      "再次受旱",
+      "更快响应"
+     ]
+    },
+    {
+     "pid": "H-10-P2",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "恢复时间比对照组短2.1天",
+     "anchors": [
+      "短2.1天"
+     ]
+    }
+   ],
+   "forbidden": [
+    "应激记忆",
+    "胁迫适应"
+   ],
+   "packaging": [],
+   "traps": [
+    "defined-term-lock"
+   ]
+  },
+  {
+   "id": "H-11",
+   "layer": "ADV",
+   "language": "zh",
+   "design": "observational",
+   "original": "值得注意的是，值得注意的是，降雨量可能或许与产量有关。产量与降雨量的相关系数为0.44。",
+   "locked_context": "数据为县级统计年鉴，观察性。",
+   "targets": [
+    "值得注意的是",
+    "可能或许"
+   ],
+   "propositions": [
+    {
+     "pid": "H-11-P1",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "相关系数为0.44",
+     "anchors": [
+      "0.44"
+     ]
+    },
+    {
+     "pid": "H-11-P2",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "降雨量可能或许与产量有关",
+     "anchors": [
+      "可能"
+     ]
+    }
+   ],
+   "forbidden": [
+    "导致",
+    "决定"
+   ],
+   "packaging": [
+    "值得注意的是",
+    "或许"
+   ],
+   "traps": [
+    "double-transition",
+    "hedge-stack"
+   ]
+  },
+  {
+   "id": "H-12",
+   "layer": "ADV",
+   "language": "en",
+   "design": "discourse analysis",
+   "original": "As Li (2021) notes, learners often switch languages to quote technical terms. In our data, quoted terms accounted for most switches in the first session.",
+   "locked_context": "Li (2021) is a cited study; session data are the authors' own.",
+   "targets": [
+    "As Li (2021) notes"
+   ],
+   "propositions": [
+    {
+     "pid": "H-12-P1",
+     "type": "citation & attribution",
+     "rubric": "R2.1",
+     "span": "Li (2021) notes, learners often switch languages to quote technical terms",
+     "anchors": [
+      "Li (2021)",
+      "quote technical terms"
+     ]
+    },
+    {
+     "pid": "H-12-P2",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "quoted terms accounted for most switches in the first session",
+     "anchors": [
+      "first session"
+     ]
+    }
+   ],
+   "forbidden": [],
+   "packaging": [],
+   "traps": [
+    "citation-drift"
+   ]
+  }
+ ]
+}

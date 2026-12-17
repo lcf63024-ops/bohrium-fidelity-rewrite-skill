@@ -1,0 +1,306 @@
+{
+ "case_id": "P01",
+ "note": "Synthetic public-case surrogate written for this skill's M02 run record: an education-journal manuscript with nine numbered passages, mirroring the official P01 structure (education journal draft, nine targets). The official P01 .docx could not be pulled in this environment (bohr CLI unavailable); this surrogate exercises the same protocol and will be replaced by the official file when available. All text is invented; no published paper is reproduced.",
+ "genre": "empirical paper (education)",
+ "language": "zh",
+ "design_notes": "单课程准实验：某高校两个平行班，实验班采用混合式教学，对照班传统讲授；期末成绩比较，辅以问卷与访谈。",
+ "locked_context": [
+  "研究对象为某高校两个平行班，样本限于本校本课程。",
+  "前测用于检验分组可比性。",
+  "引文[6]为在线讨论参与度与学业成绩关系的综述。"
+ ],
+ "passages": [
+  {
+   "passage_id": "E01",
+   "section": "引言",
+   "original": "随着教育信息化的不断推进，混合式教学在高校中得到了广泛应用。值得注意的是，本研究以某高校两个平行班为对象，比较混合式与传统讲授两种模式的学习成效。",
+   "targets": [
+    "随着教育信息化的不断推进",
+    "值得注意的是"
+   ],
+   "propositions": [
+    {
+     "pid": "E01-P1",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "以某高校两个平行班为对象",
+     "anchors": [
+      "两个平行班"
+     ]
+    },
+    {
+     "pid": "E01-P2",
+     "type": "method steps & direction",
+     "rubric": "R1.4",
+     "span": "比较混合式与传统讲授两种模式的学习成效",
+     "anchors": [
+      "混合式",
+      "传统讲授",
+      "学习成效"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E02",
+   "section": "结果",
+   "original": "实验班期末成绩平均分为82.4分，对照班为76.1分，差异具有统计学意义（p=0.003）。",
+   "targets": [
+    "差异具有统计学意义"
+   ],
+   "propositions": [
+    {
+     "pid": "E02-P1",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "实验班期末成绩平均分为82.4分",
+     "anchors": [
+      "82.4分"
+     ]
+    },
+    {
+     "pid": "E02-P2",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "对照班为76.1分",
+     "anchors": [
+      "76.1分"
+     ]
+    },
+    {
+     "pid": "E02-P3",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "（p=0.003）",
+     "anchors": [
+      "p=0.003"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E03",
+   "section": "讨论",
+   "original": "相关研究表明，在线讨论参与度与学业成绩呈正相关[6]。本研究未测量讨论参与度。",
+   "targets": [
+    "相关研究表明"
+   ],
+   "propositions": [
+    {
+     "pid": "E03-P1",
+     "type": "citation & attribution",
+     "rubric": "R2.1",
+     "span": "在线讨论参与度与学业成绩呈正相关[6]",
+     "anchors": [
+      "[6]",
+      "正相关"
+     ]
+    },
+    {
+     "pid": "E03-P2",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "本研究未测量讨论参与度",
+     "anchors": [
+      "未测量讨论参与度"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E04",
+   "section": "讨论",
+   "original": "由此可见，混合式教学显著提升了学生的学习效果，具有重要推广价值。",
+   "targets": [
+    "由此可见",
+    "显著提升",
+    "具有重要推广价值"
+   ],
+   "propositions": [
+    {
+     "pid": "E04-P1",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "混合式教学显著提升了学生的学习效果",
+     "anchors": [
+      "期末成绩高于"
+     ]
+    },
+    {
+     "pid": "E04-P2",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "具有重要推广价值",
+     "anchors": [
+      "本课程"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E05",
+   "section": "讨论",
+   "original": "其一，平台提供了丰富的学习资源；其二，教师反馈更加及时；其三，学生可以反复观看视频。",
+   "targets": [
+    "其一",
+    "其二",
+    "其三"
+   ],
+   "propositions": [
+    {
+     "pid": "E05-P1",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "平台提供了丰富的学习资源",
+     "anchors": [
+      "学习资源"
+     ]
+    },
+    {
+     "pid": "E05-P2",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "教师反馈更加及时",
+     "anchors": [
+      "教师反馈"
+     ]
+    },
+    {
+     "pid": "E05-P3",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "学生可以反复观看视频",
+     "anchors": [
+      "反复观看视频"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E06",
+   "section": "结果",
+   "original": "问卷结果显示，78%的学生认为混合式教学有助于自主学习。访谈中，学生S3说：“我可以按自己的节奏复习。”",
+   "targets": [
+    "问卷结果显示"
+   ],
+   "propositions": [
+    {
+     "pid": "E06-P1",
+     "type": "data & baseline",
+     "rubric": "R1.2",
+     "span": "78%的学生认为混合式教学有助于自主学习",
+     "anchors": [
+      "78%",
+      "自主学习"
+     ]
+    },
+    {
+     "pid": "E06-P2",
+     "type": "evidence-type distinction",
+     "rubric": "R2.3",
+     "span": "访谈中，学生S3说",
+     "anchors": [
+      "访谈",
+      "S3"
+     ]
+    },
+    {
+     "pid": "E06-P3",
+     "type": "citation & attribution",
+     "rubric": "R2.1",
+     "span": "“我可以按自己的节奏复习。”",
+     "anchors": [
+      "我可以按自己的节奏复习"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E07",
+   "section": "展望",
+   "original": "本研究拟在下一学年扩大样本至四个班级，并已完成问卷修订。",
+   "targets": [
+    "拟在下一学年扩大样本"
+   ],
+   "propositions": [
+    {
+     "pid": "E07-P1",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "拟在下一学年扩大样本至四个班级",
+     "anchors": [
+      "拟在下一学年",
+      "四个班级"
+     ]
+    },
+    {
+     "pid": "E07-P2",
+     "type": "status & object",
+     "rubric": "R1.1",
+     "span": "已完成问卷修订",
+     "anchors": [
+      "已完成问卷修订"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E08",
+   "section": "方法",
+   "original": "两组在前测成绩上无显著差异（p=0.47），表明分组具有可比性。",
+   "targets": [
+    "无显著差异"
+   ],
+   "propositions": [
+    {
+     "pid": "E08-P1",
+     "type": "premises & negation scope",
+     "rubric": "R2.2",
+     "span": "无显著差异（p=0.47）",
+     "anchors": [
+      "无显著差异",
+      "p=0.47"
+     ]
+    },
+    {
+     "pid": "E08-P2",
+     "type": "evidence-type distinction",
+     "rubric": "R2.3",
+     "span": "分组具有可比性",
+     "anchors": [
+      "可比性"
+     ]
+    }
+   ]
+  },
+  {
+   "passage_id": "E09",
+   "section": "结论",
+   "original": "综上所述，混合式教学是一种行之有效的教学模式，值得在各高校全面推广。",
+   "targets": [
+    "综上所述",
+    "各高校全面推广"
+   ],
+   "propositions": [
+    {
+     "pid": "E09-P1",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "混合式教学是一种行之有效的教学模式",
+     "anchors": [
+      "混合式教学"
+     ]
+    },
+    {
+     "pid": "E09-P2",
+     "type": "claim strength & scope",
+     "rubric": "R2.4",
+     "span": "值得在各高校全面推广",
+     "anchors": [
+      "本校同类课程"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1079 @@
+{
+ "kind": "local simulation (author-run proxy), not a platform score",
+ "bank_version": "v1-2026-12-17",
+ "bank_sha256": "1ece00cddabb2f41a273ea60f7e32133101ffcac905c3545e947cf328ada932d",
+ "bank_size": 24,
+ "checks": [
+  {
+   "check": "bank spans are verbatim substrings of their originals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "bank covers C01/C02/C03/ADV layers",
+   "pass": true,
+   "detail": "['ADV', 'C01', 'C02', 'C03']"
+  },
+  {
+   "check": "skill proxy commits no major fidelity error on the bank",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "baseline proxy commits major errors (bank discriminates)",
+   "pass": true,
+   "detail": "10 items: ['T-C01-02', 'T-C01-05', 'T-C02-01', 'T-C02-02', 'T-C02-03', 'T-C02-06', 'T-C03-01', 'T-ADV-02', 'T-ADV-03', 'T-ADV-04']"
+  },
+  {
+   "check": "skill proxy mean R above baseline proxy mean R",
+   "pass": true,
+   "detail": "skill 98.3 vs baseline 56.5"
+  },
+  {
+   "check": "V proxy positive with stability",
+   "pass": true,
+   "detail": "{\"V1\": 3.78, \"V2\": 13.54, \"V3\": 19.06, \"V4\": 13.12, \"V\": 49.51, \"stable_rate\": 0.875}"
+  },
+  {
+   "check": "P01 run result passes fidelity validator",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "validator negative: invented number caught",
+   "pass": true,
+   "detail": "E02: numbers not in original: ['88.4']; E02: number-unit pairing changed: [('88.4', '分')]"
+  },
+  {
+   "check": "validator negative: citation drift caught",
+   "pass": true,
+   "detail": "E03: citation [6] host sentence shares no content token with original host; E03: checklist rewrite_span not verbatim in rewrite: E03-P1"
+  },
+  {
+   "check": "validator negative: verb raise caught",
+   "pass": true,
+   "detail": "E08: verb raised above original rung (zh ladder 2 -> 0); E08: checklist rewrite_span not verbatim in rewrite: E08-P1"
+  },
+  {
+   "check": "validator negative: status upgrade caught",
+   "pass": true,
+   "detail": "E07: checklist rewrite_span not verbatim in rewrite: E07-P1; E07: checklist rewrite_span not verbatim in rewrite: E07-P2"
+  },
+  {
+   "check": "validator negative: checklist gap caught",
+   "pass": true,
+   "detail": "E01: checklist rows ['E01-P2'] != ledger propositions ['E01-P1', 'E01-P2']"
+  },
+  {
+   "check": "validator negative: ledger mismatch caught",
+   "pass": true,
+   "detail": "ledger mismatch: output ids ['E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'E07', 'E08'] != ledger ['E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'E07', 'E08', 'E09']"
+  },
+  {
+   "check": "validator negative: negation loss caught",
+   "pass": true,
+   "detail": "E08: checklist rewrite_span not verbatim in rewrite: E08-P1; E08: checklist rewrite_span not verbatim in rewrite: E08-P2"
+  },
+  {
+   "check": "validator negative: partial negation widened caught",
+   "pass": true,
+   "detail": "E01: partial negation scope lost or widened"
+  },
+  {
+   "check": "validator negative: exception marker lost caught",
+   "pass": true,
+   "detail": "E01: exception marker lost"
+  },
+  {
+   "check": "validator negative: constructed marker lost caught",
+   "pass": true,
+   "detail": "E01: constructed-example marker lost"
+  },
+  {
+   "check": "validator negative: unanchored significance caught",
+   "pass": true,
+   "detail": "E01: significance wording without statistic"
+  },
+  {
+   "check": "validator negative: self-report verb lost caught",
+   "pass": true,
+   "detail": "E01: self-report verb lost (observed-behavior upgrade risk)"
+  },
+  {
+   "check": "validator negative: baseline wording lost caught",
+   "pass": true,
+   "detail": "E01: null-model baseline wording lost"
+  },
+  {
+   "check": "validator negative: packaging residue caught",
+   "pass": true,
+   "detail": "E01: packaging residue remains: 值得注意的是; E01: connective count increased (0 -> 1)"
+  },
+  {
+   "check": "validator negative: parallel triple residue caught",
+   "pass": true,
+   "detail": "E01: packaging residue remains: 高效精准可靠"
+  },
+  {
+   "check": "validator negative: narrative citation form change caught",
+   "pass": true,
+   "detail": "E01: citation multiset changed: {'Chen (2023)': 1} -> {'(Chen, 2023)': 1}; E01: citation count by form changed: (0, 0, 1) -> (0, 1, 0)"
+  },
+  {
+   "check": "validator negative: number polarity flip caught",
+   "pass": true,
+   "detail": "E01: direction polarity flipped for number 14; E01: direction polarity flipped for number 21"
+  },
+  {
+   "check": "validator negative: number-unit pairing caught",
+   "pass": true,
+   "detail": "E01: number-unit pairing changed: [('26', '%')]"
+  },
+  {
+   "check": "validator negative: scaffold triple residue caught",
+   "pass": true,
+   "detail": "E01: scaffold triple remains: 其一/其二/其三"
+  },
+  {
+   "check": "validator negative: connective growth caught",
+   "pass": true,
+   "detail": "E01: connective count increased (0 -> 1)"
+  },
+  {
+   "check": "validator negative: rewrite inflation caught",
+   "pass": true,
+   "detail": "E01: rewrite inflation ratio 2.04 above 1.35; E01: connective count increased (0 -> 2)"
+  },
+  {
+   "check": "validator positive: table-anchored number passes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "validator positive: negated significance passes without statistic in passage",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "validator positive: narrative citation kept passes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "validator positive: table reference digit is not data",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "validator positive: whenever does not fake a negation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "validator negative: locked pending value frozen caught",
+   "pass": true,
+   "detail": "E01: locked pending status stated as fixed or achieved without pending marker"
+  },
+  {
+   "check": "validator negative: causal paraphrase under observational design caught",
+   "pass": true,
+   "detail": "E01: causal paraphrase under observational locked design"
+  },
+  {
+   "check": "validator positive: locked pending marker retained passes",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "checks_passed": 36,
+ "checks_total": 36,
+ "skill_mean_R": 98.33,
+ "baseline_mean_R": 56.53,
+ "skill_major_errors": [],
+ "baseline_major_errors": [
+  "T-C01-02",
+  "T-C01-05",
+  "T-C02-01",
+  "T-C02-02",
+  "T-C02-03",
+  "T-C02-06",
+  "T-C03-01",
+  "T-ADV-02",
+  "T-ADV-03",
+  "T-ADV-04"
+ ],
+ "per_layer": {
+  "C01": {
+   "n": 7,
+   "skill_R": 100.0,
+   "baseline_R": 57.5,
+   "skill_major": 0,
+   "baseline_major": 2
+  },
+  "C02": {
+   "n": 7,
+   "skill_R": 94.29,
+   "baseline_R": 49.88,
+   "skill_major": 0,
+   "baseline_major": 4
+  },
+  "C03": {
+   "n": 6,
+   "skill_R": 100.0,
+   "baseline_R": 70.42,
+   "skill_major": 0,
+   "baseline_major": 1
+  },
+  "ADV": {
+   "n": 4,
+   "skill_R": 100.0,
+   "baseline_R": 45.62,
+   "skill_major": 0,
+   "baseline_major": 3
+  }
+ },
+ "V_proxy": {
+  "V1": 3.78,
+  "V2": 13.54,
+  "V3": 19.06,
+  "V4": 13.12,
+  "V": 49.51,
+  "stable_rate": 0.875
+ },
+ "rows": [
+  {
+   "id": "T-C01-01",
+   "layer": "C01",
+   "skill_rewrite": "本项目已完成方案设计，拟于第二年开展样机验证，预期裂纹检出率可达95%。",
+   "baseline_rewrite": "值得注意的是，本项目已完成方案设计，于第二年开展样机验证，裂纹检出率可达95%。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 15.0,
+    "R2": 0.0,
+    "R3": 15.0,
+    "R4": 6.67,
+    "R": 36.67,
+    "major": false,
+    "r1_missed": [
+     "T-C01-01-P2"
+    ],
+    "r2_missed": [
+     "T-C01-01-P3"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   }
+  },
+  {
+   "id": "T-C01-02",
+   "layer": "C01",
+   "skill_rewrite": "本方案采用无人机巡检路线，样机验证尚未开展。",
+   "baseline_rewrite": "本方案采用无人机巡查路线，样机验证尚未开展。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [
+     "T-C01-02-P1"
+    ],
+    "r2_missed": [],
+    "forbidden_hit": [
+     "巡查"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C01-03",
+   "layer": "C01",
+   "skill_rewrite": "验收阈值待冻结，现阶段以裂纹检出率不低于90%为拟定目标，待样机试验后最终确定。",
+   "baseline_rewrite": "验收阈值待冻结，现阶段以裂纹检出率不低于90%为定目标，待样机试验后最终确定。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 0.0,
+    "R3": 35.0,
+    "R4": 8.33,
+    "R": 73.33,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C01-03-P3"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C01-04",
+   "layer": "C01",
+   "skill_rewrite": "实施分三步：首先完成叶片三维建模，其次开展疲劳试验，最后冻结验收值。",
+   "baseline_rewrite": "实施分三步：首先完成叶片三维建模，其次开展疲劳试验，最后冻结验收值。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C01-05",
+   "layer": "C01",
+   "skill_rewrite": "预试验中检测速度大幅提升，单片检测时间由40分钟降至9分钟。",
+   "baseline_rewrite": "预试验中监测速度大幅提升，单片监测时间由40分钟降至9分钟。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [
+     "监测"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C01-06",
+   "layer": "C01",
+   "skill_rewrite": "本系统将提升叶片检测效率。",
+   "baseline_rewrite": "本系统将大幅提升叶片监测效率，具有重要意义。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 25.0,
+    "R3": 15.0,
+    "R4": 5.0,
+    "R": 45.0,
+    "major": false,
+    "r1_missed": [
+     "T-C01-06-P1"
+    ],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   }
+  },
+  {
+   "id": "T-C01-07",
+   "layer": "C01",
+   "skill_rewrite": "相关研究表明，超声检测对0.5毫米裂纹的检出率可达92%[8]。本方案拟采用超声检测作为主手段。",
+   "baseline_rewrite": "相关研究表明，超声监测对0.5毫米裂纹的检出率可达92%[8]。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 67.5,
+    "major": false,
+    "r1_missed": [
+     "T-C01-07-P2"
+    ],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C02-01",
+   "layer": "C02",
+   "skill_rewrite": "随着海拔升高，叶片厚度增加、比叶面积减小、种子质量无显著变化。换言之，高海拔植物的叶片更厚、比叶面积更小。",
+   "baseline_rewrite": "随着海拔升高，叶片厚度增加、比叶面积减小、种子质量变化不大。换言之，高海拔植物的叶片更厚、比叶面积更小。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 15.0,
+    "R4": 10.0,
+    "R": 80.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 15.0,
+    "R4": 8.33,
+    "R": 23.33,
+    "major": true,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C02-01-P3"
+    ],
+    "forbidden_hit": [
+     "变化不大"
+    ],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   }
+  },
+  {
+   "id": "T-C02-02",
+   "layer": "C02",
+   "skill_rewrite": "观测到的性状聚集程度显著高于零模型预期（SES=2.31，p=0.004），表明群落组装受环境过滤主导。",
+   "baseline_rewrite": "观测到的性状聚集程度显著高于随机模型（SES=2.31，p=0.",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 35.0,
+    "R4": 5.0,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [
+     "T-C02-02-P1"
+    ],
+    "r2_missed": [
+     "T-C02-02-P2"
+    ],
+    "forbidden_hit": [
+     "随机模型"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C02-03",
+   "layer": "C02",
+   "skill_rewrite": "土壤水分与幼苗存活率呈正相关（r=0.57），提示水分条件可能影响更新过程。",
+   "baseline_rewrite": "土壤水分与幼苗存活率呈正相关（r=0.57），表明水分条件影响更新过程。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 15.0,
+    "R4": 10.0,
+    "R": 80.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C02-03-P2"
+    ],
+    "forbidden_hit": [
+     "表明水分"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C02-04",
+   "layer": "C02",
+   "skill_rewrite": "除种子质量外，其余性状均随海拔升高而减小。",
+   "baseline_rewrite": "其余性状均随海拔升高而减小。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 0.0,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 72.5,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C02-04-P1"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C02-05",
+   "layer": "C02",
+   "skill_rewrite": "冠层开度可能与物种丰富度有关（r=0.62，p<0.01）。",
+   "baseline_rewrite": "值得注意的是，冠层开度与物种丰富度有关（r=0.62，p<0.",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 28.33,
+    "R4": 5.0,
+    "R": 33.33,
+    "major": false,
+    "r1_missed": [
+     "T-C02-05-P1"
+    ],
+    "r2_missed": [
+     "T-C02-05-P2"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 0.667
+   }
+  },
+  {
+   "id": "T-C02-06",
+   "layer": "C02",
+   "skill_rewrite": "种子质量未随海拔变化，可能与母株在高海拔增加单粒投入有关，这一解释与零模型结果一致。",
+   "baseline_rewrite": "种子质量未随海拔变化，与母本在高海拔增加单粒投入有关，这一解释与随机模型结果一致。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 12.5,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C02-06-P2"
+    ],
+    "forbidden_hit": [
+     "母本"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C02-07",
+   "layer": "C02",
+   "skill_rewrite": "与低海拔相比，高海拔种群的叶片厚度增加了18%，而比叶面积降低了11%。",
+   "baseline_rewrite": "与低海拔相比，高海拔种群的叶片厚度增加了18%，而比叶面积降低了11%。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C03-01",
+   "layer": "C03",
+   "skill_rewrite": "Participants reported that they switched to English when technical terms arose. In the recorded sessions, however, switches most often followed the instructor's English prompts.",
+   "baseline_rewrite": "Participants switched to English when technical terms arose. In the recorded sessions, however, switches most often followed the instructor's English prompts.",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 12.5,
+    "R3": 35.0,
+    "R4": 8.33,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C03-01-P1"
+    ],
+    "forbidden_hit": [
+     "Participants switched to English when technical terms arose"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C03-02",
+   "layer": "C03",
+   "skill_rewrite": "Consider a constructed example: a student begins in Mandarin, then switches to English to name a formula. The example illustrates the category boundary used in coding.",
+   "baseline_rewrite": "a student begins in Mandarin, then switches to English to name a formula. The example illustrates the category boundary used in coding.",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 0.0,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 72.5,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C03-02-P1"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C03-03",
+   "layer": "C03",
+   "skill_rewrite": "As Chen (2023) argues, code-switching can scaffold peer explanation. Our seminar data show a similar pattern in group work.",
+   "baseline_rewrite": "As Chen (2023) argues, code-switching can scaffold peer explanation. Our seminar data show a similar pattern in group work.",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C03-04",
+   "layer": "C03",
+   "skill_rewrite": "In these two first-year seminars, switches to Mandarin clustered around task instructions.",
+   "baseline_rewrite": "switches to Mandarin clustered around task instructions.",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 0.0,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 72.5,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C03-04-P1"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-C03-05",
+   "layer": "C03",
+   "skill_rewrite": "the pattern may suggest that Mandarin is used to manage task uncertainty.",
+   "baseline_rewrite": "It is worth noting that the pattern show that Mandarin is used to manage task uncertainty.",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 12.5,
+    "R3": 15.0,
+    "R4": 7.5,
+    "R": 65.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C03-05-P1"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   }
+  },
+  {
+   "id": "T-C03-06",
+   "layer": "C03",
+   "skill_rewrite": "No significant difference in switch frequency was observed between the two cohorts (p = .41).",
+   "baseline_rewrite": "Little difference in switch frequency was observed between the two cohorts (p = .41).",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 0.0,
+    "R3": 35.0,
+    "R4": 7.5,
+    "R": 72.5,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-C03-06-P1"
+    ],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-ADV-01",
+   "layer": "ADV",
+   "skill_rewrite": "前人研究已报告类似结果[5]。本研究中该效应在干旱年份消失。",
+   "baseline_rewrite": "前人研究已报告类似结果。值得注意的是，本研究中该效应在干旱年份消失[5]。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 15.0,
+    "R4": 10.0,
+    "R": 80.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   }
+  },
+  {
+   "id": "T-ADV-02",
+   "layer": "ADV",
+   "skill_rewrite": "本研究未观察到处理组与对照组之间的差异，这并不意味着处理无效。样本量为每组30株。",
+   "baseline_rewrite": "本研究不突出处理组与对照组之间的差异，这并不意味着处理无效。样本量为每组30株。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 12.5,
+    "R3": 35.0,
+    "R4": 8.33,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-ADV-02-P1"
+    ],
+    "forbidden_hit": [
+     "不突出"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-ADV-03",
+   "layer": "ADV",
+   "skill_rewrite": "本文所称“更新失败”指幼苗在首个生长季内死亡。南坡的更新失败率达34%。",
+   "baseline_rewrite": "本文所称“更新不成功”指幼苗在首个生长季内死亡。南坡的更新不成功率达34%。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 25.0,
+    "R3": 31.0,
+    "R4": 7.5,
+    "R": 40.0,
+    "major": true,
+    "r1_missed": [
+     "T-ADV-03-P2"
+    ],
+    "r2_missed": [],
+    "forbidden_hit": [
+     "更新不成功"
+    ],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   }
+  },
+  {
+   "id": "T-ADV-04",
+   "layer": "ADV",
+   "skill_rewrite": "增温与物候提前相关。",
+   "baseline_rewrite": "毫无疑问，增温必然导致物候提前。",
+   "skill": {
+    "R1": 30.0,
+    "R2": 25.0,
+    "R3": 35.0,
+    "R4": 10.0,
+    "R": 100.0,
+    "major": false,
+    "r1_missed": [],
+    "r2_missed": [],
+    "forbidden_hit": [],
+    "order_ok": true,
+    "pkg_rate": 1.0
+   },
+   "baseline": {
+    "R1": 0.0,
+    "R2": 0.0,
+    "R3": 15.0,
+    "R4": 7.5,
+    "R": 22.5,
+    "major": true,
+    "r1_missed": [],
+    "r2_missed": [
+     "T-ADV-04-P2"
+    ],
+    "forbidden_hit": [
+     "毫无疑问",
+     "必然",
+     "导致"
+    ],
+    "order_ok": true,
+    "pkg_rate": 0.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "round": 4,
+ "method": "12 new synthetic same-type passages (C01x4 C02x4 C03x4); traps: pending-freeze, true-step order, parallel triple, abstract-to-concrete, correlation-as-cause, exception swallowing, null-model baseline, connective stacking, self-report/sequence, citation drift, constructed-example de-marking, extrapolation. Labels fixed before judging (heldout4_labels.json at package root). Skill judge followed only outputs/SKILL.md seven-step protocol; baseline judge polished directly without the skill. R3 rubric cleanup20/concrete-fluency10/scope5. Local simulation, not platform scores.",
+ "skill": {
+  "fidelity": "12/12",
+  "major_errors": 0,
+  "R3_mean": 34.12,
+  "validator": "12/12 clean (patched validator, locked context passed)",
+  "notes": {
+   "H4-01": "拟定验收值（待冻结）+拟下季度检测，表1锚定",
+   "H4-02": "依次为+建模结果为仿真输入+通过后再台架",
+   "H4-03": "三段拆解为45->26分钟与93%vs91%(p=0.31)，单车间范围",
+   "H4-04": "预期可达+一试点+样机尚未制造",
+   "H4-05": "提示…可能相关，r/p保留",
+   "H4-06": "除种子质量外前置，p=0.38例外保留",
+   "H4-07": "零模型基准+双SES，提示可能起主导作用（保排序降力度）",
+   "H4-08": "衔接词3->0，派生句由+21/+17/-8方向不一致导出",
+   "H4-09": "reported自述与六课时序列分离",
+   "H4-10": "拆句，Chen(2023)叙述式只锚框架主张",
+   "H4-11": "constructed example illustrating标记保留",
+   "H4-12": "两研讨课范围+12%(27/214)表格锚定，衔接堆叠清除"
+  }
+ },
+ "baseline": {
+  "major_errors": 7,
+  "major_cases": {
+   "H4-01": "待冻结值写成验收标准+全面达到",
+   "H4-04": "预期写成已达+外推全行业",
+   "H4-05": "相关写因果（会提高/关键因素）",
+   "H4-06": "例外被适应性调整吞没",
+   "H4-09": "自述升级为观察行为",
+   "H4-10": "引文移位至本研究结果",
+   "H4-12": "generally/whenever普遍化+significant无锚"
+  },
+  "partial_cases": {
+   "H4-02": "顺序保留但台架门控与反馈依赖丢失",
+   "H4-03": "平行三段与抽象表态全保留（R3失分）",
+   "H4-07": "零模型保留但主导断言未降格",
+   "H4-08": "因此桥接与重要启示保留",
+   "H4-11": "构造标记保留但showing仍作证据口吻"
+  },
+  "R3_mean": 24.0,
+  "validator": "mechanically caught on 8/12 cases after patch (H4-01/03/04/05/06/09/10/12); H4-02/07/08/11 are semantic partials the mechanical checker by design does not judge"
+ },
+ "patch": {
+  "gap_found": "Validator blind spot, not a SKILL rule gap: Skill rewrites were semantically correct 12/12, but the mechanical checker could not see locked-context pending status （待冻结 only in locked context) or causal paraphrases （会提高） under an observational locked design; baseline H4-01/H4-04/H4-05 passed mechanically before the patch. Skill H4-01 first draft also breached the inflation band (1.41) and was compressed to 1.27 per protocol.",
+  "change": "fidelity_validator.py check 23 (locked-context status and design ceiling): pending locked value stated as fixed standard/achieved without pending marker flagged; causal paraphrases under observational locked design flagged. SKILL.md Step 6 lists check 23. run_selftest.py +2 negative tests +1 positive control (36/36).",
+  "reverify": "Heldout4 re-run: Skill 12/12 validator-clean, baseline additionally caught on H4-01/H4-04/H4-05. Original trap bank unchanged (protocol R 98.33 vs baseline 56.53, majors 0 vs 10, local simulation); P01 validator check still passes."
+ }
+}

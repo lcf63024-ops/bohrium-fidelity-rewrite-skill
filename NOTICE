@@ -1,0 +1,33 @@
+NOTICE — design attribution for fidelity-rewrite
+
+This skill's core design (proposition ledger, diagnosis-authorized
+rewrite actions, fidelity checklist, adversarial flip check) is original
+to its authors and shares its lineage with the team's ai-53cb5f80
+entry. The following open-source projects contributed design ideas
+(methods, structures, and evaluation approaches) that were adapted with
+all criteria text and examples written from scratch; no repository
+text, examples, or code is copied:
+
+- dongshuyan/compass-skills (academic-humanizer) — MIT License
+  (semantic contract: claim preservation, locked spans, deletion
+  safety, claim ledger; terminology contract; single arbitration
+  order with fidelity before style)
+- LeoAndJellyfish/academic-less-ai-tone — MIT License
+  (Chinese preservation checklist: objects, values, comparison
+  direction, scope and citations; standard-library preflight script
+  organization)
+- matsuikentaro1/humanizer_academic — MIT License
+  (preserve-list conditions, two-direction hedge calibration,
+  revision-added-number detection checker design; this package's
+  validator is an original implementation following that design)
+- AIScientists-Dev/academic-humanizer — MIT License
+  (claim-evidence verb-strength ladder structure, proposal
+  claim-feasibility criterion)
+- conorbronsdon/avoid-ai-writing — MIT License
+  (evaluation layering, per-rule statistics method, mention/use
+  distinction)
+
+Academic concepts cited (no text copied): Hyland's metadiscourse
+model (2005) and hedging/boosting research (1998); LLM-as-judge
+calibration literature (MT-Bench position bias, G-Eval frozen
+evaluation steps).

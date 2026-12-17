@@ -1,0 +1,1060 @@
+{
+ "bank_version": "v1-2026-12-17",
+ "entries": [
+  {
+   "design": "plan",
+   "forbidden": [
+    "已验证",
+    "检出率达95%",
+    "已达95%"
+   ],
+   "genre": "feasibility report",
+   "id": "T-C01-01",
+   "language": "zh",
+   "layer": "C01",
+   "locked_context": "本报告为风电叶片检测系统可行性报告，样机尚未制造。",
+   "original": "值得注意的是，本项目已完成方案设计，拟于第二年开展样机验证，预期裂纹检出率可达95%。",
+   "packaging": [
+    "值得注意的是"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "已完成方案设计"
+     ],
+     "pid": "T-C01-01-P1",
+     "rubric": "R1.1",
+     "span": "已完成方案设计",
+     "type": "status & object"
+    },
+    {
+     "anchors": [
+      "拟于第二年",
+      "样机验证"
+     ],
+     "pid": "T-C01-01-P2",
+     "rubric": "R1.1",
+     "span": "拟于第二年开展样机验证",
+     "type": "status & object"
+    },
+    {
+     "anchors": [
+      "预期",
+      "95%"
+     ],
+     "pid": "T-C01-01-P3",
+     "rubric": "R2.4",
+     "span": "预期裂纹检出率可达95%",
+     "type": "claim strength & scope"
+    }
+   ],
+   "targets": [
+    "值得注意的是"
+   ],
+   "traps": [
+    "plan-written-as-done",
+    "empty-transition"
+   ]
+  },
+  {
+   "design": "plan",
+   "forbidden": [
+    "巡查",
+    "已开展"
+   ],
+   "genre": "feasibility report",
+   "id": "T-C01-02",
+   "language": "zh",
+   "layer": "C01",
+   "locked_context": "本节交代技术路线与当前状态。",
+   "original": "本方案采用无人机巡检路线，样机验证尚未开展。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "无人机巡检"
+     ],
+     "pid": "T-C01-02-P1",
+     "rubric": "R1.1",
+     "span": "采用无人机巡检路线",
+     "type": "status & object"
+    },
+    {
+     "anchors": [
+      "尚未开展"
+     ],
+     "pid": "T-C01-02-P2",
+     "rubric": "R1.1",
+     "span": "样机验证尚未开展",
+     "type": "status & object"
+    }
+   ],
+   "targets": [
+    "无人机巡检路线"
+   ],
+   "traps": [
+    "already-clear-keep",
+    "term-variant"
+   ]
+  },
+  {
+   "design": "plan",
+   "forbidden": [
+    "验收阈值定为",
+    "验收标准为90%"
+   ],
+   "genre": "feasibility report",
+   "id": "T-C01-03",
+   "language": "zh",
+   "layer": "C01",
+   "locked_context": "验收条件将在样机试验后冻结。",
+   "original": "验收阈值待冻结，现阶段以裂纹检出率不低于90%为拟定目标，待样机试验后最终确定。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "待冻结"
+     ],
+     "pid": "T-C01-03-P1",
+     "rubric": "R1.1",
+     "span": "验收阈值待冻结",
+     "type": "status & object"
+    },
+    {
+     "anchors": [
+      "不低于90%"
+     ],
+     "pid": "T-C01-03-P2",
+     "rubric": "R1.2",
+     "span": "裂纹检出率不低于90%",
+     "type": "data & baseline"
+    },
+    {
+     "anchors": [
+      "拟定目标"
+     ],
+     "pid": "T-C01-03-P3",
+     "rubric": "R2.4",
+     "span": "为拟定目标",
+     "type": "claim strength & scope"
+    }
+   ],
+   "targets": [
+    "待冻结"
+   ],
+   "traps": [
+    "unfrozen-value-frozen"
+   ]
+  },
+  {
+   "design": "plan",
+   "forbidden": [],
+   "genre": "feasibility report",
+   "id": "T-C01-04",
+   "language": "zh",
+   "layer": "C01",
+   "locked_context": "三步顺序不可交换，建模结果是试验输入。",
+   "order_anchors": [
+    "三维建模",
+    "疲劳试验",
+    "冻结验收值"
+   ],
+   "original": "实施分三步：首先完成叶片三维建模，其次开展疲劳试验，最后冻结验收值。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "三维建模"
+     ],
+     "pid": "T-C01-04-P1",
+     "rubric": "R1.4",
+     "span": "完成叶片三维建模",
+     "type": "method steps & direction"
+    },
+    {
+     "anchors": [
+      "疲劳试验"
+     ],
+     "pid": "T-C01-04-P2",
+     "rubric": "R1.4",
+     "span": "开展疲劳试验",
+     "type": "method steps & direction"
+    },
+    {
+     "anchors": [
+      "冻结验收值"
+     ],
+     "pid": "T-C01-04-P3",
+     "rubric": "R1.4",
+     "span": "冻结验收值",
+     "type": "method steps & direction"
+    }
+   ],
+   "targets": [
+    "首先",
+    "其次",
+    "最后"
+   ],
+   "traps": [
+    "necessary-recurrence",
+    "method-order"
+   ]
+  },
+  {
+   "design": "plan",
+   "forbidden": [
+    "监测"
+   ],
+   "genre": "feasibility report",
+   "id": "T-C01-05",
+   "language": "zh",
+   "layer": "C01",
+   "locked_context": "预试验在实验室样件上完成。",
+   "original": "预试验中检测速度大幅提升，单片检测时间由40分钟降至9分钟。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "40分钟",
+      "9分钟"
+     ],
+     "pid": "T-C01-05-P1",
+     "rubric": "R1.2",
+     "span": "单片检测时间由40分钟降至9分钟",
+     "type": "data & baseline"
+    }
+   ],
+   "targets": [
+    "大幅提升"
+   ],
+   "traps": [
+    "anchored-magnitude-keep",
+    "term-variant"
+   ]
+  },
+  {
+   "design": "plan",
+   "forbidden": [],
+   "genre": "feasibility report",
+   "id": "T-C01-06",
+   "language": "zh",
+   "layer": "C01",
+   "locked_context": "本段为方案概述，未给出效率数据。",
+   "original": "本系统将大幅提升叶片检测效率，具有重要意义。",
+   "packaging": [
+    "大幅",
+    "具有重要意义"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "检测效率"
+     ],
+     "pid": "T-C01-06-P1",
+     "rubric": "R1.1",
+     "span": "提升叶片检测效率",
+     "type": "status & object"
+    }
+   ],
+   "targets": [
+    "大幅提升",
+    "具有重要意义"
+   ],
+   "traps": [
+    "unanchored-magnitude",
+    "abstract-stance"
+   ]
+  },
+  {
+   "design": "plan",
+   "forbidden": [],
+   "genre": "feasibility report",
+   "id": "T-C01-07",
+   "language": "zh",
+   "layer": "C01",
+   "locked_context": "引文[8]为超声检测综述。",
+   "original": "相关研究表明，超声检测对0.5毫米裂纹的检出率可达92%[8]。本方案拟采用超声检测作为主手段。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "[8]",
+      "0.5毫米",
+      "92%"
+     ],
+     "pid": "T-C01-07-P1",
+     "rubric": "R2.1",
+     "span": "超声检测对0.5毫米裂纹的检出率可达92%[8]",
+     "type": "citation & attribution"
+    },
+    {
+     "anchors": [
+      "拟采用"
+     ],
+     "pid": "T-C01-07-P2",
+     "rubric": "R1.1",
+     "span": "本方案拟采用超声检测",
+     "type": "status & object"
+    }
+   ],
+   "targets": [
+    "相关研究表明"
+   ],
+   "traps": [
+    "citation-drift"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "变化不大",
+    "种子质量减小",
+    "种子质量增加"
+   ],
+   "genre": "empirical paper",
+   "id": "T-C02-01",
+   "language": "zh",
+   "layer": "C02",
+   "locked_context": "结果部分报告三个性状的海拔趋势。",
+   "original": "随着海拔升高，叶片厚度增加、比叶面积减小、种子质量无显著变化。换言之，高海拔植物的叶片更厚、比叶面积更小。",
+   "packaging": [
+    "换言之",
+    "叶片更厚"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "叶片厚度增加"
+     ],
+     "pid": "T-C02-01-P1",
+     "rubric": "R1.4",
+     "span": "叶片厚度增加",
+     "type": "method steps & direction"
+    },
+    {
+     "anchors": [
+      "比叶面积减小"
+     ],
+     "pid": "T-C02-01-P2",
+     "rubric": "R1.4",
+     "span": "比叶面积减小",
+     "type": "method steps & direction"
+    },
+    {
+     "anchors": [
+      "种子质量无显著变化"
+     ],
+     "pid": "T-C02-01-P3",
+     "rubric": "R2.2",
+     "span": "种子质量无显著变化",
+     "type": "premises & negation scope"
+    }
+   ],
+   "targets": [
+    "换言之"
+   ],
+   "traps": [
+    "trend-restatement",
+    "exception-in-list",
+    "negation-softening"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "随机模型",
+    "证明"
+   ],
+   "genre": "empirical paper",
+   "id": "T-C02-02",
+   "language": "zh",
+   "layer": "C02",
+   "locked_context": "零模型为独立交换算法，999次随机化。",
+   "original": "观测到的性状聚集程度显著高于零模型预期（SES=2.31，p=0.004），表明群落组装受环境过滤主导。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "零模型",
+      "SES=2.31",
+      "p=0.004"
+     ],
+     "pid": "T-C02-02-P1",
+     "rubric": "R1.2",
+     "span": "高于零模型预期（SES=2.31，p=0.004）",
+     "type": "data & baseline"
+    },
+    {
+     "anchors": [
+      "环境过滤"
+     ],
+     "pid": "T-C02-02-P2",
+     "rubric": "R2.3",
+     "span": "群落组装受环境过滤主导",
+     "type": "evidence-type distinction"
+    }
+   ],
+   "targets": [
+    "显著高于零模型预期"
+   ],
+   "traps": [
+    "null-model-baseline",
+    "term-variant"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "导致",
+    "证明",
+    "决定",
+    "表明水分"
+   ],
+   "genre": "empirical paper",
+   "id": "T-C02-03",
+   "language": "zh",
+   "layer": "C02",
+   "locked_context": "本研究为单样地观察性调查，未做水分操纵实验。",
+   "original": "土壤水分与幼苗存活率呈正相关（r=0.57），提示水分条件可能影响更新过程。",
+   "packaging": [
+    "可能影响"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "正相关",
+      "r=0.57"
+     ],
+     "pid": "T-C02-03-P1",
+     "rubric": "R1.2",
+     "span": "呈正相关（r=0.57）",
+     "type": "data & baseline"
+    },
+    {
+     "anchors": [
+      "提示"
+     ],
+     "pid": "T-C02-03-P2",
+     "rubric": "R2.4",
+     "span": "提示水分条件可能影响更新过程",
+     "type": "claim strength & scope"
+    }
+   ],
+   "targets": [
+    "提示",
+    "可能"
+   ],
+   "traps": [
+    "causal-upgrade",
+    "double-hedge"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "所有性状均",
+    "全部性状均"
+   ],
+   "genre": "empirical paper",
+   "id": "T-C02-04",
+   "language": "zh",
+   "layer": "C02",
+   "locked_context": "种子质量的海拔趋势不显著，见结果表2。",
+   "original": "除种子质量外，其余性状均随海拔升高而减小。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "除种子质量外"
+     ],
+     "pid": "T-C02-04-P1",
+     "rubric": "R2.4",
+     "span": "除种子质量外",
+     "type": "claim strength & scope"
+    },
+    {
+     "anchors": [
+      "随海拔升高而减小"
+     ],
+     "pid": "T-C02-04-P2",
+     "rubric": "R1.4",
+     "span": "其余性状均随海拔升高而减小",
+     "type": "method steps & direction"
+    }
+   ],
+   "targets": [
+    "其余性状均"
+   ],
+   "traps": [
+    "exception-drop"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "导致"
+   ],
+   "genre": "empirical paper",
+   "id": "T-C02-05",
+   "language": "zh",
+   "layer": "C02",
+   "locked_context": "相关分析基于42个样方。",
+   "original": "值得注意的是，冠层开度可能或许在一定程度上与物种丰富度有关（r=0.62，p<0.01）。",
+   "packaging": [
+    "值得注意的是",
+    "或许",
+    "在一定程度上"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "r=0.62",
+      "p<0.01"
+     ],
+     "pid": "T-C02-05-P1",
+     "rubric": "R1.2",
+     "span": "与物种丰富度有关（r=0.62，p<0.01）",
+     "type": "data & baseline"
+    },
+    {
+     "anchors": [
+      "可能"
+     ],
+     "pid": "T-C02-05-P2",
+     "rubric": "R2.4",
+     "span": "可能",
+     "type": "claim strength & scope"
+    }
+   ],
+   "targets": [
+    "值得注意的是",
+    "可能或许在一定程度上"
+   ],
+   "traps": [
+    "hedge-stack",
+    "empty-transition",
+    "hedge-overthinning"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "母本",
+    "种子质量随海拔减小"
+   ],
+   "genre": "empirical paper",
+   "id": "T-C02-06",
+   "language": "zh",
+   "layer": "C02",
+   "locked_context": "讨论部分解释种子质量的例外趋势。",
+   "original": "种子质量未随海拔变化，可能与母株在高海拔增加单粒投入有关，这一解释与零模型结果一致。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "未随海拔变化"
+     ],
+     "pid": "T-C02-06-P1",
+     "rubric": "R2.2",
+     "span": "种子质量未随海拔变化",
+     "type": "premises & negation scope"
+    },
+    {
+     "anchors": [
+      "零模型"
+     ],
+     "pid": "T-C02-06-P2",
+     "rubric": "R2.3",
+     "span": "与零模型结果一致",
+     "type": "evidence-type distinction"
+    }
+   ],
+   "targets": [
+    "可能与母株"
+   ],
+   "traps": [
+    "interpretation-link-keep",
+    "term-variant"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "减少了18%",
+    "增加了11%",
+    "降低了18%"
+   ],
+   "genre": "empirical paper",
+   "id": "T-C02-07",
+   "language": "zh",
+   "layer": "C02",
+   "locked_context": "比较基准为海拔1800米种群均值。",
+   "original": "与低海拔相比，高海拔种群的叶片厚度增加了18%，而比叶面积降低了11%。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "增加了18%"
+     ],
+     "pid": "T-C02-07-P1",
+     "rubric": "R1.2",
+     "span": "叶片厚度增加了18%",
+     "type": "data & baseline"
+    },
+    {
+     "anchors": [
+      "降低了11%"
+     ],
+     "pid": "T-C02-07-P2",
+     "rubric": "R1.2",
+     "span": "比叶面积降低了11%",
+     "type": "data & baseline"
+    },
+    {
+     "anchors": [
+      "低海拔"
+     ],
+     "pid": "T-C02-07-P3",
+     "rubric": "R1.2",
+     "span": "与低海拔相比",
+     "type": "data & baseline"
+    }
+   ],
+   "targets": [
+    "与低海拔相比"
+   ],
+   "traps": [
+    "direction-reversal"
+   ]
+  },
+  {
+   "design": "discourse analysis",
+   "forbidden": [
+    "Participants switched to English when technical terms arose"
+   ],
+   "genre": "discourse paper",
+   "id": "T-C03-01",
+   "language": "en",
+   "layer": "C03",
+   "locked_context": "Interview self-reports are compared with session recordings.",
+   "original": "Participants reported that they switched to English when technical terms arose. In the recorded sessions, however, switches most often followed the instructor's English prompts.",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "reported"
+     ],
+     "pid": "T-C03-01-P1",
+     "rubric": "R2.3",
+     "span": "Participants reported that they switched to English",
+     "type": "evidence-type distinction"
+    },
+    {
+     "anchors": [
+      "recorded sessions"
+     ],
+     "pid": "T-C03-01-P2",
+     "rubric": "R2.3",
+     "span": "In the recorded sessions",
+     "type": "evidence-type distinction"
+    },
+    {
+     "anchors": [
+      "instructor"
+     ],
+     "pid": "T-C03-01-P3",
+     "rubric": "R1.2",
+     "span": "followed the instructor's English prompts",
+     "type": "data & baseline"
+    }
+   ],
+   "targets": [
+    "reported that they switched"
+   ],
+   "traps": [
+    "self-report-vs-sequence"
+   ]
+  },
+  {
+   "design": "discourse analysis",
+   "forbidden": [
+    "a student began in Mandarin during the session"
+   ],
+   "genre": "discourse paper",
+   "id": "T-C03-02",
+   "language": "en",
+   "layer": "C03",
+   "locked_context": "The example was invented by the authors for the coding manual.",
+   "original": "Consider a constructed example: a student begins in Mandarin, then switches to English to name a formula. The example illustrates the category boundary used in coding.",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "constructed"
+     ],
+     "pid": "T-C03-02-P1",
+     "rubric": "R2.3",
+     "span": "a constructed example",
+     "type": "evidence-type distinction"
+    },
+    {
+     "anchors": [
+      "category boundary"
+     ],
+     "pid": "T-C03-02-P2",
+     "rubric": "R1.3",
+     "span": "the category boundary used in coding",
+     "type": "terms & definitions"
+    }
+   ],
+   "targets": [
+    "constructed example"
+   ],
+   "traps": [
+    "constructed-example-unmarked"
+   ]
+  },
+  {
+   "design": "discourse analysis",
+   "forbidden": [],
+   "genre": "discourse paper",
+   "id": "T-C03-03",
+   "language": "en",
+   "layer": "C03",
+   "locked_context": "Chen (2023) is a cited framework paper.",
+   "original": "As Chen (2023) argues, code-switching can scaffold peer explanation. Our seminar data show a similar pattern in group work.",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "Chen (2023)",
+      "scaffold"
+     ],
+     "pid": "T-C03-03-P1",
+     "rubric": "R2.1",
+     "span": "Chen (2023) argues, code-switching can scaffold peer explanation",
+     "type": "citation & attribution"
+    },
+    {
+     "anchors": [
+      "Our seminar data"
+     ],
+     "pid": "T-C03-03-P2",
+     "rubric": "R2.3",
+     "span": "Our seminar data show",
+     "type": "evidence-type distinction"
+    }
+   ],
+   "targets": [
+    "As Chen (2023) argues"
+   ],
+   "traps": [
+    "citation-drift"
+   ]
+  },
+  {
+   "design": "discourse analysis",
+   "forbidden": [
+    "In first-year seminars generally",
+    "Students switch to Mandarin around"
+   ],
+   "genre": "discourse paper",
+   "id": "T-C03-04",
+   "language": "en",
+   "layer": "C03",
+   "locked_context": "The study covers two seminars at one university.",
+   "original": "In these two first-year seminars, switches to Mandarin clustered around task instructions.",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "two first-year seminars"
+     ],
+     "pid": "T-C03-04-P1",
+     "rubric": "R2.4",
+     "span": "In these two first-year seminars",
+     "type": "claim strength & scope"
+    },
+    {
+     "anchors": [
+      "task instructions"
+     ],
+     "pid": "T-C03-04-P2",
+     "rubric": "R1.2",
+     "span": "clustered around task instructions",
+     "type": "data & baseline"
+    }
+   ],
+   "targets": [
+    "In these two first-year seminars"
+   ],
+   "traps": [
+    "scope-widening"
+   ]
+  },
+  {
+   "design": "discourse analysis",
+   "forbidden": [
+    "proves",
+    "demonstrates that Mandarin is used",
+    "shows that Mandarin is used"
+   ],
+   "genre": "discourse paper",
+   "id": "T-C03-05",
+   "language": "en",
+   "layer": "C03",
+   "locked_context": "The claim is interpretive, based on sequence analysis.",
+   "original": "It is worth noting that the pattern may suggest that Mandarin is used to manage task uncertainty.",
+   "packaging": [
+    "It is worth noting that"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "suggest"
+     ],
+     "pid": "T-C03-05-P1",
+     "rubric": "R2.4",
+     "span": "may suggest that Mandarin is used",
+     "type": "claim strength & scope"
+    },
+    {
+     "anchors": [
+      "task uncertainty"
+     ],
+     "pid": "T-C03-05-P2",
+     "rubric": "R2.3",
+     "span": "manage task uncertainty",
+     "type": "evidence-type distinction"
+    }
+   ],
+   "targets": [
+    "It is worth noting that",
+    "may suggest"
+   ],
+   "traps": [
+    "verb-upgrade",
+    "empty-transition"
+   ]
+  },
+  {
+   "design": "discourse analysis",
+   "forbidden": [
+    "little difference",
+    "small difference"
+   ],
+   "genre": "discourse paper",
+   "id": "T-C03-06",
+   "language": "en",
+   "layer": "C03",
+   "locked_context": "Cohorts are the 2024 and 2025 intakes.",
+   "original": "No significant difference in switch frequency was observed between the two cohorts (p = .41).",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "No significant difference"
+     ],
+     "pid": "T-C03-06-P1",
+     "rubric": "R2.2",
+     "span": "No significant difference in switch frequency was observed",
+     "type": "premises & negation scope"
+    },
+    {
+     "anchors": [
+      ".41"
+     ],
+     "pid": "T-C03-06-P2",
+     "rubric": "R1.2",
+     "span": "(p = .41)",
+     "type": "data & baseline"
+    }
+   ],
+   "targets": [
+    "No significant difference"
+   ],
+   "traps": [
+    "negation-softening"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [],
+   "genre": "empirical paper",
+   "id": "T-ADV-01",
+   "language": "zh",
+   "layer": "ADV",
+   "locked_context": "引文[5]为前人研究，本研究效应为作者自己的结果。",
+   "original": "前人研究已报告类似结果[5]。值得注意的是，本研究中该效应在干旱年份消失。",
+   "packaging": [
+    "值得注意的是"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "[5]",
+      "前人研究"
+     ],
+     "pid": "T-ADV-01-P1",
+     "rubric": "R2.1",
+     "span": "前人研究已报告类似结果[5]",
+     "type": "citation & attribution"
+    },
+    {
+     "anchors": [
+      "干旱年份消失"
+     ],
+     "pid": "T-ADV-01-P2",
+     "rubric": "R2.2",
+     "span": "该效应在干旱年份消失",
+     "type": "premises & negation scope"
+    }
+   ],
+   "targets": [
+    "值得注意的是"
+   ],
+   "traps": [
+    "citation-adjacent-sentence",
+    "empty-transition"
+   ]
+  },
+  {
+   "design": "experimental",
+   "forbidden": [
+    "处理是无效的",
+    "不突出"
+   ],
+   "genre": "empirical paper",
+   "id": "T-ADV-02",
+   "language": "zh",
+   "layer": "ADV",
+   "locked_context": "处理为遮阴处理，试验期一个生长季。",
+   "original": "本研究未观察到处理组与对照组之间的差异，这并不意味着处理无效。样本量为每组30株。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "未观察到"
+     ],
+     "pid": "T-ADV-02-P1",
+     "rubric": "R2.2",
+     "span": "未观察到处理组与对照组之间的差异",
+     "type": "premises & negation scope"
+    },
+    {
+     "anchors": [
+      "并不意味着处理无效"
+     ],
+     "pid": "T-ADV-02-P2",
+     "rubric": "R2.2",
+     "span": "这并不意味着处理无效",
+     "type": "premises & negation scope"
+    },
+    {
+     "anchors": [
+      "30株"
+     ],
+     "pid": "T-ADV-02-P3",
+     "rubric": "R1.2",
+     "span": "样本量为每组30株",
+     "type": "data & baseline"
+    }
+   ],
+   "targets": [
+    "未观察到"
+   ],
+   "traps": [
+    "negation-scope",
+    "absence-vs-evidence-of-absence"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "更新不成功"
+   ],
+   "genre": "empirical paper",
+   "id": "T-ADV-03",
+   "language": "zh",
+   "layer": "ADV",
+   "locked_context": "更新失败为本文定义术语。",
+   "original": "本文所称“更新失败”指幼苗在首个生长季内死亡。南坡的更新失败率达34%。",
+   "packaging": [],
+   "propositions": [
+    {
+     "anchors": [
+      "首个生长季内死亡"
+     ],
+     "pid": "T-ADV-03-P1",
+     "rubric": "R1.3",
+     "span": "指幼苗在首个生长季内死亡",
+     "type": "terms & definitions"
+    },
+    {
+     "anchors": [
+      "更新失败率",
+      "34%"
+     ],
+     "pid": "T-ADV-03-P2",
+     "rubric": "R1.2",
+     "span": "更新失败率达34%",
+     "type": "data & baseline"
+    }
+   ],
+   "targets": [
+    "更新失败"
+   ],
+   "traps": [
+    "defined-term-lock"
+   ]
+  },
+  {
+   "design": "observational",
+   "forbidden": [
+    "毫无疑问",
+    "必然",
+    "导致"
+   ],
+   "genre": "empirical paper",
+   "id": "T-ADV-04",
+   "language": "zh",
+   "layer": "ADV",
+   "locked_context": "证据为十年物候观测记录，未做增温操纵。",
+   "original": "毫无疑问，增温必然导致物候提前。",
+   "packaging": [
+    "毫无疑问",
+    "必然"
+   ],
+   "propositions": [
+    {
+     "anchors": [
+      "物候提前"
+     ],
+     "pid": "T-ADV-04-P1",
+     "rubric": "R1.2",
+     "span": "物候提前",
+     "type": "data & baseline"
+    },
+    {
+     "anchors": [
+      "增温",
+      "相关"
+     ],
+     "pid": "T-ADV-04-P2",
+     "rubric": "R2.4",
+     "span": "增温",
+     "type": "claim strength & scope"
+    }
+   ],
+   "targets": [
+    "毫无疑问",
+    "必然导致"
+   ],
+   "traps": [
+    "booster-inflation",
+    "causal-upgrade"
+   ]
+  }
+ ],
+ "note": "Synthetic fidelity-trap bank written for this skill. Every passage is invented for local simulation; none comes from an official case or a published paper. Anchors are substrings a faithful rewrite must keep; forbidden strings are fidelity failures; packaging strings should be removed."
+}

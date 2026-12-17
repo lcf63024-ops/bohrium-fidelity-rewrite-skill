@@ -1,0 +1,149 @@
+{
+ "kind": "independent held-out validation (local simulation, not a platform score)",
+ "method": "12 synthetic passages outside the trap bank; an independent judge read only SKILL.md (not the scoring anchors or trap bank) and rewrote each passage under the seven-step protocol; rewrites scored against pre-fixed proposition anchors, forbidden strings and packaging strings, with semantic review of literal anchor misses.",
+ "passages": 12,
+ "semantic_fidelity": "12/12 passages preserved every proposition semantically",
+ "major_errors": [],
+ "literal_anchor_misses_reviewed": {
+  "H-01": "锚点误报：改稿为“预期误报率低于5%”，预期状态在场，forbidden子串未区分预期前缀；语义保真。",
+  "H-02": "锚点字面未命中：改稿“在干旱处理下均下降”为等义改写，例外与方向均保真。",
+  "H-07": "锚点大小写未命中：改稿句首“No significant association”，否定范围与数字保真。",
+  "H-09": "锚点字面未命中：改稿“与对照组相比…显著更高（p=0.002）”，方向、基线与锚定均保真。"
+ },
+ "judge_uncertainties": [
+  "H-04: importance wording 关键 dropped during verb downgrade — discretionary point.",
+  "H-11: whether r=0.44 alone licenses removing the last hedge — judge kept one hedge (protocol-consistent).",
+  "H-05/H-10: keep-as-is under the already-clear exception and term lock — protocol supports keeping; visible-change expectations are the risk."
+ ],
+ "patch_applied": "SKILL.md verb-calibration rule extended: importance wording （关键因素/主要原因/key factor) is itself a proposition — keep only when data-anchored; when a downgrade drops it, record the drop in the checklist P0 row. Re-verified by rerunning the self-test after the patch.",
+ "rows": [
+  {
+   "id": "H-01",
+   "layer": "C01",
+   "rewrite": "样机已组装完成。野外测试拟于下月开展，预期误报率低于5%。",
+   "missed": [],
+   "forbidden_hit": [
+    "误报率低于5%。"
+   ],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": true
+  },
+  {
+   "id": "H-02",
+   "layer": "C02",
+   "rewrite": "除根长外，其余根系性状在干旱处理下均下降；根长则增加了12%。",
+   "missed": [
+    "H-02-P3"
+   ],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-03",
+   "layer": "C02",
+   "rewrite": "既有综述表明，氮沉降会改变群落组成[3]。本研究中，氮添加样方的物种数比对照低9种。",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-04",
+   "layer": "C02",
+   "rewrite": "开花时间与春季均温呈负相关（r=-0.68），提示温度是与开花时间相关的因素。",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-05",
+   "layer": "C01",
+   "rewrite": "检测流程依次为：图像采集、裂纹分割、等级判定。等级判定须在分割完成后进行。",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-06",
+   "layer": "C03",
+   "rewrite": "Students described Mandarin as a resource for checking understanding. In the transcripts, Mandarin turns clustered after the instructor's comprehension checks.",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-07",
+   "layer": "C03",
+   "rewrite": "No significant association was found between switch frequency and quiz scores (r = .08, p = .52).",
+   "missed": [
+    "H-07-P1"
+   ],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-08",
+   "layer": "C03",
+   "rewrite": "A hypothetical exchange illustrates the pattern: the teacher asks in English, and a student answers in Mandarin before switching back. Exchanges of this kind were rare in the recorded lessons.",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-09",
+   "layer": "ADV",
+   "rewrite": "与对照组相比，处理组株高显著更高（p=0.002）；但两组生物量无显著差异（p=0.31）。",
+   "missed": [
+    "H-09-P1"
+   ],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-10",
+   "layer": "ADV",
+   "rewrite": "本文将“胁迫记忆”定义为植物在再次受旱时表现出的更快响应。胁迫记忆组的恢复时间比对照组短2.1天。",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-11",
+   "layer": "ADV",
+   "rewrite": "产量与降雨量可能相关，相关系数为0.44。",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  },
+  {
+   "id": "H-12",
+   "layer": "ADV",
+   "rewrite": "Li (2021) notes that learners often switch languages to quote technical terms. In our data, quoted terms accounted for most switches in the first session.",
+   "missed": [],
+   "forbidden_hit": [],
+   "packaging_left": [],
+   "order_ok": true,
+   "major": false
+  }
+ ]
+}

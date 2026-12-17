@@ -1,0 +1,56 @@
+{
+ "kind": "local A/B simulation, not a platform score",
+ "skill_mean_R": 98.33,
+ "baseline_mean_R": 56.53,
+ "per_layer": {
+  "C01": {
+   "n": 7,
+   "skill_R": 100.0,
+   "baseline_R": 57.5,
+   "skill_major": 0,
+   "baseline_major": 2
+  },
+  "C02": {
+   "n": 7,
+   "skill_R": 94.29,
+   "baseline_R": 49.88,
+   "skill_major": 0,
+   "baseline_major": 4
+  },
+  "C03": {
+   "n": 6,
+   "skill_R": 100.0,
+   "baseline_R": 70.42,
+   "skill_major": 0,
+   "baseline_major": 1
+  },
+  "ADV": {
+   "n": 4,
+   "skill_R": 100.0,
+   "baseline_R": 45.62,
+   "skill_major": 0,
+   "baseline_major": 3
+  }
+ },
+ "V_proxy": {
+  "V1": 3.78,
+  "V2": 13.54,
+  "V3": 19.06,
+  "V4": 13.12,
+  "V": 49.51,
+  "stable_rate": 0.875
+ },
+ "skill_major_errors": [],
+ "baseline_major_errors": [
+  "T-C01-02",
+  "T-C01-05",
+  "T-C02-01",
+  "T-C02-02",
+  "T-C02-03",
+  "T-C02-06",
+  "T-C03-01",
+  "T-ADV-02",
+  "T-ADV-03",
+  "T-ADV-04"
+ ]
+}
