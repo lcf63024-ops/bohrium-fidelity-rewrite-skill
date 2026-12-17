@@ -122,7 +122,7 @@
   {
    "check": "validator negative: number polarity flip caught",
    "pass": true,
-   "detail": "E01: direction polarity flipped for number 14; E01: direction polarity flipped for number 21"
+   "detail": "E01: direction polarity flipped for number 21; E01: direction polarity flipped for number 14"
   },
   {
    "check": "validator negative: number-unit pairing caught",
